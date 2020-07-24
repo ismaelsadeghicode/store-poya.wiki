@@ -1,0 +1,10 @@
+**micro controller on pooya store project**
+# registration ---> has 5 field data,password,email,name,family name --done
+# login ---> it takes email and password to login to system. -- need to add spring security
+# admin --->under designing
+# user --->under designing
+# adding ---> adding product has fields like name,seller,date,price,type,category,etc.. --under development
+
+                       
+
+
