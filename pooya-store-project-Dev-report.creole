@@ -1,0 +1,7 @@
+# Technical info
+
+**Database:** at this moment we don’t have any database selected but for putting our development on the road I used sql stuff (needs to be change) –23/July.
+
+**Controller:**currently I am working on the login and register microcontrollers and register micro controller looks finished but  for login I understand it must be associated with spring security and it must has its own jsp repository for connection  to database but now for learning reason its getting all date from register micro controller --23/July.
+
+**UI:**installing a react and nod.js is done and also I was able to create hello world app on react –23/July
